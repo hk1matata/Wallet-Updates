@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "mandatory": true,
   "apkUrl": "https://github.com/hk1matata/Wallet-Updates/releases/download/v1.2/wallet.apk",
   "releaseNotes": "Wallet version 1.2"
