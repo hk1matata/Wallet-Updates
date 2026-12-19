@@ -7,12 +7,13 @@
   "apkUrl": "https://github.com/hk1matata/Wallet-Updates/releases/latest/download/wallet.apk",
   "notification": {
     "status": true,
+    "onlyDevice": [],
+    "_onlyDevice_options": "[] | new | existing | deviceId",
     "color": "#0284c7",
     "startsAt": "2026-12-19",
     "expiresAt": "2026-12-27",
     "repeat": true,
     "autoHideSec": 0,
-    "onlyDevice": [],
     "link": "",
     "title": "مرحباً بكم في المحفظة",
     "msg": "صباح الخير"
