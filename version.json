@@ -8,10 +8,10 @@
   "notification": {
     "status": true,
     "onlyDevice": [],
-    "_onlyDevice_options": "[] | new | existing | deviceId",
+    "_onlyDevice_options": "[] | new | existing | v2 | deviceId",
     "color": "#0284c7",
     "startsAt": "2026-12-19",
-    "expiresAt": "2026-12-27",
+    "expiresAt": "2027-01-05",
     "repeat": true,
     "autoHideSec": 0,
     "link": "",
