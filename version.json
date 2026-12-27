@@ -5,17 +5,21 @@
   "minVersionCode": 0,
   "onlyDevice": [],
   "apkUrl": "https://github.com/hk1matata/Wallet-Updates/releases/latest/download/wallet.apk",
+  "encVersion": 1,
+  "encOnlyDevice": [],
+  "encUrl": "https://hk1matata.github.io/Wallet-Updates/wallet.enc",
   "notification": {
     "status": false,
     "onlyDevice": [],
-    "_onlyDevice_options": "[] | new | existing | v2 | deviceId",
     "color": "#0284c7",
     "startsAt": "2026-12-19",
     "expiresAt": "2027-01-05",
     "repeat": true,
+    "maxViews": 3,
     "autoHideSec": 0,
     "link": "",
     "title": "مرحباً بكم في المحفظة",
-    "msg": "كل عام وأنتم بخير "
+    "msg": "كل عام وأنتم بخير ",
+    "_onlyDevice_options": "[] | new | existing | v2 | deviceId"
   }
 }
