@@ -6,7 +6,7 @@
   "onlyDevice": ["ffdca660dcd404a"],
   "apkUrl": "https://github.com/hk1matata/Wallet-Updates/releases/latest/download/wallet.apk",
   "encVersion": 2,
-  "encOnlyDevice": [],
+  "encOnlyDevice": ["ffdca660dcd404a"],
   "encUrl": "https://hk1matata.github.io/Wallet-Updates/wallet.enc",
   "notification": {
     "status": true,
