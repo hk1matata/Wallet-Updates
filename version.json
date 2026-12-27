@@ -10,8 +10,8 @@
   "encOnlyDevice": [],
   "encUrl": "https://hk1matata.github.io/Wallet-Updates/wallet.enc",
   "notification": {
-    "status": false,
-    "onlyDevice": [],
+    "status": true,
+    "onlyDevice": ["ffdcca660dcd404a],
     "color": "#0284c7",
     "startsAt": "2026-12-19",
     "expiresAt": "2027-01-05",
