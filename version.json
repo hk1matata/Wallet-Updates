@@ -5,7 +5,7 @@
   "minVersionCode": 0,
   "onlyDevice": ["ffd6ca660dcd404a"],
   "apkUrl": "https://github.com/hk1matata/Wallet-Updates/releases/latest/download/wallet.apk",
-  "encVersion": 1,
+  "encVersion": 2,
   "encSilent": false,
   "encOnlyDevice": [],
   "encUrl": "https://hk1matata.github.io/Wallet-Updates/wallet.enc",
