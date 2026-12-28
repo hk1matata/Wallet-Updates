@@ -1,9 +1,9 @@
 {
   "versionCode": 3,
   "versionName": "1.2",
-  "mandatory": false,
+  "mandatory": true,
   "minVersionCode": 0,
-  "onlyDevice": ["ffd6ca660dcd404a"],
+  "onlyDevice": [],
   "apkUrl": "https://github.com/hk1matata/Wallet-Updates/releases/latest/download/wallet.apk",
   "encEnabled": false,
   "encSilent": false,
