@@ -13,14 +13,14 @@
     "status": false,
     "onlyDevice": ["ffd6ca660dcd404a"],
     "color": "#0284c7",
-    "startsAt": "2026-12-19",
-    "expiresAt": "2027-01-05",
+    "startsAt": "2026-12-31",
+    "expiresAt": "2027-01-03",
     "repeat": true,
-    "maxViews": 10,
+    "maxViews": 20,
     "autoHideSec": 0,
     "link": "",
-    "title": "مرحباً بكم في المحفظة",
-    "msg": "كل عام وأنتم بخير ",
+    "title": "2027 يبدأ بوجودك",
+    "msg": "كل عام وأنتم بخير، جعل الله هذا العام جبرًا لخواطركم وبداية لكل ما تتمنون. ",
     "_onlyDevice_options": "[] | new | existing | v2 | deviceId"
   }
 }
