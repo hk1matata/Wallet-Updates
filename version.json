@@ -11,7 +11,7 @@
   "encUrl": "https://hk1matata.github.io/Wallet-Updates/wallet.enc",
   "notification": {
     "status": true,
-    "onlyDevice": ["ffd6ca660dcd404a"],
+    "onlyDevice": [],
     "color": "#0284c7",
     "startsAt": "2026-12-29",
     "expiresAt": "2027-01-03",
@@ -20,7 +20,7 @@
     "autoHideSec": 0,
     "link": "",
     "title": "2027 يبدأ بوجودك",
-    "msg": "كل عام وأنتم بخير، جعل الله هذا العام جبرًا لخواطركم وبداية لكل ما تتمنون. ",
+    "msg": "كل عام وأنتم بخير، جعل الله هذا العام جبرًا لخواطركم وبداية لكل ما تتمنون",
     "_onlyDevice_options": "[] | new | existing | v2 | deviceId"
   }
 }
